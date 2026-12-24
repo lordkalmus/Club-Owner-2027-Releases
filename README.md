@@ -16,6 +16,8 @@ Buy a club, or several. Hire and sack the manager, approve transfers, talk to sp
 
 Intel Macs and the Epic version are not supported. With any other game version the mod changes nothing in FM and tells you so.
 
+**Skins:** tested with CTRL, Heffem, Jonukas, Priisek (Sidebar) and WTS.
+
 On Game Pass and Mac, use a save you do not mind losing, and please report what happens.
 
 ## Install
@@ -72,10 +74,12 @@ To play without mods, clear the Launch Options.
 
 - Buy a club, or a part of one; own several, connected in FM as “Same Board”
 - Run for president of a club owned by its members
-- Hire and sack managers and staff, with FM’s own wages and buyouts
-- Buy, sell and lend players; approve or reject what your manager wants
+- Hire and sack managers and staff, with FM’s own wages and compensation
+- Buy, sell and loan players; approve or reject what your manager wants
 - Offer contracts with bonuses and clauses
 - Sell 11 sponsorship rights to real brands
+- Set the season's goals, cups included
+- Attend your club's matches
 - Invest, take dividends, borrow, set budgets
 - Set ticket prices, add seats, or build a new stadium
 - See your stadium and changing room in 3D
