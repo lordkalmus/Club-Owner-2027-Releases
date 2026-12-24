@@ -12,13 +12,27 @@ Buy a club, or several. Hire and sack the manager, approve transfers, talk to sp
 |---|---|---|
 | **Windows, Steam** | 27.2.1 | Yes |
 | **Windows, Game Pass** | 27.2.0 | Not on a real installation yet |
-| **Mac, Steam** (Apple chip: M1 or newer) | 27.2.1 | Not on a real Mac yet |
+| **Mac, Steam** (Apple chip: M1 or newer) | 27.2.1 | Not in FM on a real Mac yet |
 
 Intel Macs and the Epic version are not supported. With any other game version the mod changes nothing in FM and tells you so.
 
 On Game Pass and Mac, use a save you do not mind losing, and please report what happens.
 
-## Install on Windows
+## Install
+
+| | Download |
+|---|---|
+| **Windows** (Steam or Game Pass) | [**Installer for Windows**](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest/download/Club.Owner.2027.Installer.exe) |
+| **Mac** (Apple chip, Steam) | [**Installer for Mac**](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest/download/Club.Owner.2027.Installer.Mac.zip) |
+
+Close FM, open the installer, click **Install**. BepInEx is included; other mods stay.
+
+In FM, load a career and click **Club Owner** in Portal. The first start takes a few minutes. Updates are automatic.
+
+**Blocked the first time?** Windows: **More info → Run anyway**. Mac: **System Settings → Privacy & Security → Open Anyway**.
+
+<details>
+<summary>Install by hand on Windows</summary>
 
 You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/projects/bepinex_be) (Unity IL2CPP, Windows x64). Do not replace a newer BepInEx with an older one.
 
@@ -27,7 +41,10 @@ You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/project
 3. Unpack it into the folder that holds `fm.exe`, so that its `BepInEx` folder joins the one already there. On Game Pass that is inside `XboxGames\Football Manager 27\Content`.
 4. Start FM, load a career, and click **Club Owner** in Portal, or press **Ctrl+Shift+O**.
 
-## Install on a Mac
+</details>
+
+<details>
+<summary>Install by hand on a Mac</summary>
 
 BepInEx is already in the Mac download. Update macOS first.
 
@@ -48,6 +65,8 @@ BepInEx is already in the Mac download. Update macOS first.
 **You already use codexx01's BepInEx?** Keep your folder. Copy only `BepInEx/plugins/ClubOwner2027` and `BepInEx/patchers/ClubOwner2027.Updater.dll` into it.
 
 To play without mods, clear the Launch Options.
+
+</details>
 
 ## What you can do
 
@@ -79,7 +98,7 @@ The mod asks once whether it may send **crash reports** to the author. A report 
 
 ## Remove
 
-Close FM and delete these from FM's `BepInEx` folder:
+On Windows, open the installer again and click **Remove**. By hand: close FM and delete these from FM's `BepInEx` folder:
 
 - `plugins\ClubOwner2027`
 - `patchers\ClubOwner2027.Updater.dll`
