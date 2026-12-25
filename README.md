@@ -99,7 +99,7 @@ The mod looks for a new version on this page when FM starts, and installs it at 
 
 Press **Ctrl+Shift+R** where you see the problem, or use System → Settings → **Report a Problem**.
 
-The mod asks once whether it may send **crash reports** to the author. A report holds the logs, the mod's settings and the list of your mods. It never holds your saves, and your Windows name, PC name, Steam ID and e-mail addresses are taken out. Without your yes, nothing is sent by itself.
+The mod asks once whether it may send **crash reports** to the author. A report holds the logs, the mod's settings, the list of your mods and, after a crash, what Windows or macOS recorded about it. It never holds your saves, and your Windows name, PC name, Steam ID and e-mail addresses are taken out. Without your yes, nothing is sent by itself.
 
 **FM does not start on your Mac?** Open an [issue](https://github.com/lordkalmus/Club-Owner-2027-Releases/issues) and add `launch.log`, `fm27_doorstop.log` and `BepInEx/LogOutput.log` from the folder `FM27-BepInEx`. They can hold your Mac user name; take it out first if you do not want it to be public.
 
