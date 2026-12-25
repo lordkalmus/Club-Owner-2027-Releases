@@ -39,7 +39,7 @@ In FM, load a career and click **Club Owner** in Portal. The first start takes a
 You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/projects/bepinex_be) (Unity IL2CPP, Windows x64). Do not replace a newer BepInEx with an older one.
 
 1. Close FM.
-2. Download `Club.Owner.2027.0.1.0.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
+2. Download `Club.Owner.2027.0.1.1.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
 3. Unpack it into the folder that holds `fm.exe`, so that its `BepInEx` folder joins the one already there. On Game Pass that is inside `XboxGames\Football Manager 27\Content`.
 4. Start FM, load a career, and click **Club Owner** in Portal, or press **Ctrl+Shift+O**.
 
@@ -51,7 +51,7 @@ You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/project
 BepInEx is already in the Mac download. Update macOS first.
 
 1. Close FM. In Steam, right-click Football Manager 27 → **Manage** → **Browse local files**.
-2. Download `Club.Owner.2027.0.1.0.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
+2. Download `Club.Owner.2027.0.1.1.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
 3. Open **Terminal**, paste this line and press Enter:
 
    ```
