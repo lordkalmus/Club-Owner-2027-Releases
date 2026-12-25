@@ -11,8 +11,8 @@ Buy a club, or several. Hire and sack the manager, approve transfers, talk to sp
 | | Game version | Tested |
 |---|---|---|
 | **Windows, Steam** | 27.2.1 | Yes |
-| **Windows, Epic** | 27.2.1 | Not on a real installation yet |
-| **Windows, Game Pass** | 27.2.0 and newer | Not on a real installation yet |
+| **Windows, Epic** | 27.2.1 |Yes |
+| **Windows, Game Pass** | 27.2.0 and newer | Yes |
 | **Mac, Steam** (Apple chip: M1 or newer) | 27.2.1 | Not in FM on a real Mac yet |
 
 On Mac, only the Steam version works. Intel Macs are not supported. The mod also works on other game versions. If one does not fit, the mod stays off and tells you so.
@@ -115,7 +115,7 @@ On a Mac that folder is `FM27-BepInEx/BepInEx`. To remove everything there, clea
 
 ## Thanks
 
-The Mac loader is by **codexx01** and used with permission: [FM27 BepInEx for macOS](https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified). It builds on **sptndc**'s work for FM26. [BepInEx](https://github.com/BepInEx/BepInEx) (LGPL-2.1) and the other parts of the loader belong to their authors and keep their own licences; the loader's source is in its folder.
+The Mac loader is by **codexx01** : [FM27 BepInEx for macOS](https://sortitoutsi.net/content/78080/fm27-bepinex-6-il2cpp-for-macos-apple-silicon-latest-macos-no-game-files-modified). It builds on **sptndc**'s work for FM26. [BepInEx](https://github.com/BepInEx/BepInEx) (LGPL-2.1) and the other parts of the loader belong to their authors and keep their own licences; the loader's source is in its folder.
 
 ## Rights
 
