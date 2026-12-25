@@ -11,20 +11,21 @@ Buy a club, or several. Hire and sack the manager, approve transfers, talk to sp
 | | Game version | Tested |
 |---|---|---|
 | **Windows, Steam** | 27.2.1 | Yes |
-| **Windows, Game Pass** | 27.2.0 | Not on a real installation yet |
+| **Windows, Epic** | 27.2.1 | Not on a real installation yet |
+| **Windows, Game Pass** | 27.2.0 and newer | Not on a real installation yet |
 | **Mac, Steam** (Apple chip: M1 or newer) | 27.2.1 | Not in FM on a real Mac yet |
 
-Intel Macs and the Epic version are not supported. With any other game version the mod changes nothing in FM and tells you so.
+On Mac, only the Steam version works. Intel Macs are not supported. The mod also works on other game versions. If one does not fit, the mod stays off and tells you so.
 
 **Skins:** tested with CTRL, Heffem, Jonukas, Priisek (Sidebar) and WTS.
 
-On Game Pass and Mac, use a save you do not mind losing, and please report what happens.
+On Epic, Game Pass and Mac, use a save you do not mind losing, and please report what happens.
 
 ## Install
 
 | | Download |
 |---|---|
-| **Windows** (Steam or Game Pass) | [**Installer for Windows**](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest/download/Club.Owner.2027.Installer.exe) |
+| **Windows** (Steam, Epic or Game Pass) | [**Installer for Windows**](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest/download/Club.Owner.2027.Installer.exe) |
 | **Mac** (Apple chip, Steam) | [**Installer for Mac**](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest/download/Club.Owner.2027.Installer.Mac.zip) |
 
 Close FM, open the installer, click **Install**. BepInEx is included; other mods stay.
@@ -39,7 +40,7 @@ In FM, load a career and click **Club Owner** in Portal. The first start takes a
 You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/projects/bepinex_be) (Unity IL2CPP, Windows x64). Do not replace a newer BepInEx with an older one.
 
 1. Close FM.
-2. Download `Club.Owner.2027.0.1.1.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
+2. Download `Club.Owner.2027.0.1.2.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
 3. Unpack it into the folder that holds `fm.exe`, so that its `BepInEx` folder joins the one already there. On Game Pass that is inside `XboxGames\Football Manager 27\Content`.
 4. Start FM, load a career, and click **Club Owner** in Portal, or press **Ctrl+Shift+O**.
 
@@ -51,7 +52,7 @@ You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/project
 BepInEx is already in the Mac download. Update macOS first.
 
 1. Close FM. In Steam, right-click Football Manager 27 → **Manage** → **Browse local files**.
-2. Download `Club.Owner.2027.0.1.1.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
+2. Download `Club.Owner.2027.0.1.2.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
 3. Open **Terminal**, paste this line and press Enter:
 
    ```
@@ -81,6 +82,8 @@ To play without mods, clear the Launch Options.
 - Set the season's goals, cups included
 - Attend your club's matches
 - Invest, take dividends, borrow, set budgets
+- Upgrade your club from Amateur to Professional
+- See all money in the currency you select in FM
 - Set ticket prices, add seats, or build a new stadium
 - See your stadium and changing room in 3D
 - Own the women's team too
