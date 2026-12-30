@@ -40,7 +40,7 @@ In FM, load a career and click **Club Owner** in Portal. The first start takes a
 You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/projects/bepinex_be) (Unity IL2CPP, Windows x64). Do not replace a newer BepInEx with an older one.
 
 1. Close FM.
-2. Download `Club.Owner.2027.0.1.3.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
+2. Download `Club.Owner.2027.0.1.5.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
 3. Unpack it into the folder that holds `fm.exe`, so that its `BepInEx` folder joins the one already there. On Game Pass that is inside `XboxGames\Football Manager 27\Content`.
 4. Start FM, load a career, and click **Club Owner** in Portal, or press **Ctrl+Shift+O**.
 
@@ -52,7 +52,7 @@ You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/project
 BepInEx is already in the Mac download. Update macOS first.
 
 1. Close FM. In Steam, right-click Football Manager 27 → **Manage** → **Browse local files**.
-2. Download `Club.Owner.2027.0.1.3.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
+2. Download `Club.Owner.2027.0.1.5.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
 3. Open **Terminal**, paste this line and press Enter:
 
    ```
@@ -73,14 +73,16 @@ To play without mods, clear the Launch Options.
 
 ## What you can do
 
-- Buy a club, or a part of one; own several, connected in FM as “Same Board”
+- Buy a club, a part of one, or one together with a consortium; own several, linked in FM, with academy players moving up to your main club
 - Run for president of a club owned by its members
 - Hire and sack managers and staff, with FM’s own wages and compensation
 - Buy, sell and loan players; approve or reject what your manager wants
 - Offer contracts with bonuses and clauses
-- Let your Director of Football look for players to buy and sell
+- Search all players by attributes, statistics, value and contract
+- Let your Director of Football look for players to buy and sell, from your shortlist and within your limits
 - Sell 11 sponsorship rights to real brands
-- Set the season's goals, cups included
+- Set the season's goals and the board's objectives, league title and cups included
+- Change your club's name, colours, city and stadium name
 - Attend your club's matches
 - Invest, take dividends, borrow, set budgets
 - Upgrade your club from Amateur to Professional
@@ -88,7 +90,7 @@ To play without mods, clear the Launch Options.
 - Set ticket prices, add seats, or build a new stadium
 - See your stadium and changing room in 3D
 - Own the women's team too
-- Decide 152 events, or hand jobs to your staff and go on holiday
+- Decide 193 events, or hand jobs to your staff and go on holiday
 
 In 24 languages. The translations were made with AI: corrections are welcome.
 
