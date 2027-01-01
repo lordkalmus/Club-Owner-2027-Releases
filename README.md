@@ -13,7 +13,7 @@ Buy a club, or several. Hire and sack the manager, approve transfers, talk to sp
 | **Windows, Steam** | 27.2.1 | Yes |
 | **Windows, Epic** | 27.2.1 |Yes |
 | **Windows, Game Pass** | 27.2.0 and newer | Yes |
-| **Mac, Steam** (Apple chip: M1 or newer) | 27.2.1 | Not in FM on a real Mac yet |
+| **Mac, Steam** (Apple chip: M1 or newer) | 27.2.1 | By players |
 
 On Mac, only the Steam version works. Intel Macs are not supported. The mod also works on other game versions. If one does not fit, the mod stays off and tells you so.
 
@@ -40,7 +40,7 @@ In FM, load a career and click **Club Owner** in Portal. The first start takes a
 You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/projects/bepinex_be) (Unity IL2CPP, Windows x64). Do not replace a newer BepInEx with an older one.
 
 1. Close FM.
-2. Download `Club.Owner.2027.0.1.5.1.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
+2. Download `Club.Owner.2027.0.1.6.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest).
 3. Unpack it into the folder that holds `fm.exe`, so that its `BepInEx` folder joins the one already there. On Game Pass that is inside `XboxGames\Football Manager 27\Content`.
 4. Start FM, load a career, and click **Club Owner** in Portal, or press **Ctrl+Shift+O**.
 
@@ -52,7 +52,7 @@ You also need [BepInEx 6, build 793 or newer](https://builds.bepinex.dev/project
 BepInEx is already in the Mac download. Update macOS first.
 
 1. Close FM. In Steam, right-click Football Manager 27 → **Manage** → **Browse local files**.
-2. Download `Club.Owner.2027.0.1.5.1.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
+2. Download `Club.Owner.2027.0.1.6.Mac.zip` from the [newest release](https://github.com/lordkalmus/Club-Owner-2027-Releases/releases/latest), unpack it, and put the folder `FM27-BepInEx` next to `fm.app`.
 3. Open **Terminal**, paste this line and press Enter:
 
    ```
@@ -100,7 +100,7 @@ The mod looks for a new version on this page when FM starts, and installs it at 
 
 ## Problems
 
-Press **Ctrl+Shift+R** where you see the problem, or use System → Settings → **Report a Problem**.
+Press **Ctrl+R** where you see the problem, or use System → Settings → **Report a Problem**.
 
 The mod asks once whether it may send **crash reports** to the author. A report holds the logs, the mod's settings, the list of your mods and, after a crash, what Windows or macOS recorded about it. It never holds your saves, and your Windows name, PC name, Steam ID and e-mail addresses are taken out. Without your yes, nothing is sent by itself.
 
